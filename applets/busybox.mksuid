@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Make list of configuration variables regarding suid handling
 
 # input $1: full path to autoconf.h

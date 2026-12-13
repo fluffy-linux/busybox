@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Make busybox links list file.
 
 # input $1: full path to Config.h

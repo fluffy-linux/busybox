@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 export LC_ALL=POSIX
 export LC_CTYPE=POSIX

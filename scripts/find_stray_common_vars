@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Common variables are elusive, they don't show up in size output!
 # This script will show all commons in *.o, sorted by size

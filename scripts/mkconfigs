@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 #
 # Copyright (C) 2002 Khalid Aziz <khalid_aziz at hp.com>
 # Copyright (C) 2002 Randy Dunlap <rddunlap at osdl.org>

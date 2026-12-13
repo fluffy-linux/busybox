@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # If not specified in environment...
 if ! test "$LIBC"; then

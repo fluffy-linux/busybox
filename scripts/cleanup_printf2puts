@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # Processes current directory recursively:
 # printf("abc\n") -> puts("abc"). Beware of fprintf etc...

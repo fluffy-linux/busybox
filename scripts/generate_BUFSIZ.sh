@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Called from top-level directory a-la
 #
 # scripts/generate_BUFSIZ.sh include/common_bufsiz.h

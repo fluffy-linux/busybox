@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 # Whitespace fixer
 # Usage: fix_ws [dir]...
 

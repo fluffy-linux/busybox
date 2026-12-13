@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 grep -n -B1 -r $'^\t*}$' . | grep -A1 '.[ch]-[0-9]*-$'
 grep -n -A1 -r $'^\t*{$' . | grep -B1 '.[ch]-[0-9]*-$'

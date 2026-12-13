@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # This script finds applets with multiple uses of bb_common_bufsiz1
 # (== possible bugs).
